@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Sofá Ibiza tradicional com chaise",
+    "slug": "sofa-ibiza",
+    "min": 6000,
+    "max": 8400,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-ibiza/",
+    "images": []
+  },
+  {
+    "name": "Sofá Ibiza Quadrado com chaise",
+    "slug": "sofa",
+    "min": 6800,
+    "max": 9700,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa/",
+    "images": []
+  },
+  {
+    "name": "Sofá Chesterfield",
+    "slug": "sofa-chesterfield",
+    "min": 5600,
+    "max": 8600,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-chesterfield/",
+    "images": []
+  },
+  {
+    "name": "Sofá Nobili 2.30m – Modelo Italiano",
+    "slug": "sofa-nobili-modelo-italiano",
+    "min": 8300,
+    "max": 9200,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-nobili-modelo-italiano/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Chesterfield",
+    "slug": "poltrona-chesterfield",
+    "min": 3400,
+    "max": 4000,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-chesterfield/",
+    "images": []
+  },
+  {
+    "name": "Sofá BOX 2.20m",
+    "slug": "sofa-detalhe-costura",
+    "min": 5000,
+    "max": 5700,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-detalhe-costura/",
+    "images": []
+  },
+  {
+    "name": "Sofá Ibiza tradicional",
+    "slug": "sofa-ibiza-tradicional",
+    "min": 6000,
+    "max": 8400,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-ibiza-tradicional/",
+    "images": []
+  },
+  {
+    "name": "Sofá Sofalini 2.20m",
+    "slug": "sofa-z",
+    "min": 6500,
+    "max": 7500,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-z/",
+    "images": []
+  },
+  {
+    "name": "Sofá captonê",
+    "slug": "sofa-y",
+    "min": 6800,
+    "max": 7400,
+    "category": "Sofás",
+    "url": "https://nobiliimperium.com.br/produto/sofa-y/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Tela",
+    "slug": "554",
+    "min": 2900,
+    "max": 3200,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/554/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Taco",
+    "slug": "poltrona-taco",
+    "min": 2110,
+    "max": 2830,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-taco/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Sevilha",
+    "slug": "poltrona-sevilha",
+    "min": 3000,
+    "max": 3490,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-sevilha/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Sela",
+    "slug": "poltrona-sela",
+    "min": 2600,
+    "max": 3300,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-sela/",
+    "images": []
+  },
+  {
+    "name": "Poltrona New Chester",
+    "slug": "poltrona-new-chester",
+    "min": 4180,
+    "max": 5050,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-new-chester/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Malbec",
+    "slug": "poltrona-malbec",
+    "min": 3420,
+    "max": 3960,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-malbec/",
+    "images": []
+  },
+  {
+    "name": "Poltrona Luna",
+    "slug": "poltrona-luna",
+    "min": 2820,
+    "max": 3360,
+    "category": "Poltronas",
+    "url": "https://nobiliimperium.com.br/produto/poltrona-luna/",
+    "images": []
+  }
+]
