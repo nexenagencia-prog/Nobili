@@ -3,7 +3,7 @@ const ROOT='https://nobiliimperium.com.br';
 const headers={'User-Agent':'NobiliCatalog/1.0 (+https://nobiliimperium.com.br)','Accept':'application/json,text/html;q=0.9'};
 const get=(url)=>fetch(url,{headers,signal:AbortSignal.timeout(6500)});
 const clean=(s='')=>String(s).replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&#8211;|&ndash;/g,'–').replace(/&nbsp;/g,' ').replace(/&#039;|&#39;/g,"'").trim();
-function safeImage(v){try{const u=new URL(v,ROOT);return u.protocol==='https:'&&(/(^|\.)nobiliimperium\.com\.br$/.test(u.hostname))?u.href:null}catch{return null}}
+function safeImage(v){try{const u=new URL(v,ROOT);return u.protocol==='https:'&&(/(^|\.)nobiliimperium\.com\.br$/.test(u.hostname))&&!/POLTRONA-CHESTERFIELD-EM-COURO-LEGITIMO-marca-nobili-imperium/i.test(u.pathname)?u.href:null}catch{return null}}
 function safeLink(v){try{const u=new URL(v,ROOT);return u.hostname==='nobiliimperium.com.br'&&u.protocol==='https:'&&u.pathname.startsWith('/produto/')?u.href:null}catch{return null}}
 function price(v,minor){return v==null||v===''?null:Number(v)/10**minor}
 function normalize(p){const minor=p.prices?.currency_minor_unit??2;const range=p.prices?.price_range;const min=price(range?.min_amount??p.prices?.price,minor),max=price(range?.max_amount??p.prices?.price,minor);const cats=(p.categories||[]).map(c=>clean(c.name));return {id:p.id,slug:p.slug,name:clean(p.name),min,max,category:cats[0]||'Mobiliário',categories:cats,url:safeLink(p.permalink),images:(p.images||[]).map(i=>safeImage(i.src)).filter(Boolean),description:clean(p.short_description||p.description),inStock:p.is_in_stock}}
