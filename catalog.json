@@ -1,146 +1,570 @@
 [
   {
-    "name": "Sofá Ibiza tradicional com chaise",
+    "id": 786,
     "slug": "sofa-ibiza",
+    "name": "Sofá Ibiza tradicional com chaise",
     "min": 6000,
     "max": 8400,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-ibiza/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-3.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-1.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-2.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-2-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-verde-marca-nobili-imperium-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-scaled.jpg"
+    ],
+    "description": "SOFÁ IBIZA TRADICIONAL COM CHAISE NOBILI IMPERIUM\nOpções de tamanho\n\n2,10m\n2,40m\n2,70m\n3,00m\n\n \nDetalhes\n\nCouro legitimo\nEspuma tudo da Herval D33\nManta Premium\nFibra siliconizada\nPés em aço inoxidável\nEucalipto madeiras\nChapa naval\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Sofá Ibiza Quadrado com chaise",
+    "id": 763,
     "slug": "sofa",
+    "name": "Sofá Ibiza Quadrado com chaise",
     "min": 6800,
     "max": 9700,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/sofa-living-ibiza-couro-legitimo-marca-nobili-imperium-4.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/sofa-living-ibiza-couro-legitimo-marca-nobili-imperium-3.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/sofa-living-ibiza-couro-legitimo-marca-nobili-imperium-2.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/sofa-living-ibiza-couro-legitimo-marca-nobili-imperium-1.jpeg"
+    ],
+    "description": "NOME NOBILI IMPERIUM\nOpções de tamanho\n\n2,10m\n2,40m\n2,70m\n3,00m\n\n \nDetalhes\n\nCouro legitimo\nEspuma tudo da Herval D33\nManta Premium\nFibra siliconizada\nPés em aço inoxidável\nEucalipto madeiras\nChapa naval\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Sofá Chesterfield",
+    "id": 748,
     "slug": "sofa-chesterfield",
+    "name": "Sofá Chesterfield",
     "min": 5600,
     "max": 8600,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-chesterfield/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-1.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-4.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-7.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-8.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-6.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-bordo-marca-nobili-imperium-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Chesterfield-couro-legitimo-marca-nobili-imperium-3.jpeg"
+    ],
+    "description": "CHESTERFIELD NOBILI IMPERIUM\nOpções:\n\n3 Lugares 2,40m\n2 Lugares 1,86m\n\n \nUm clássico que atravessa gerações.\nO legítimo Sofá Chesterfield, produzido artesanalmente pela Nobili Imperium, unindo a imponência do design clássico ao acabamento de alto padrão.\n&#x2728; Couro legítimo\n&#x1faa1; Capitonê e acabamento artesanal\n&#x1f528; Detalhes feitos à mão\n&#x1f4d0; Produção personalizada\n&#x1f3ed; Direto da fábrica\nUm sofá pensado para quem não procura apenas um móvel, mas uma peça que transforma o ambiente e transmite personalidade.\nNOBILI IMPERIUM\nElegância que permanece.",
+    "inStock": true
   },
   {
-    "name": "Sofá Nobili 2.30m – Modelo Italiano",
+    "id": 740,
     "slug": "sofa-nobili-modelo-italiano",
+    "name": "Sofá Nobili 2.30m- Modelo Italiano",
     "min": 8300,
     "max": 9200,
-    "category": "Sofás",
+    "category": "Sofá Retrátil",
+    "categories": [
+      "Sofá Retrátil"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-nobili-modelo-italiano/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-2.30m-couro-legitimo-modelo-italiano-marca-nobili-imerium-1.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-2.30m-couro-legitimo-modelo-italiano-marca-nobili-imerium-3.jpeg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-2.30m-couro-legitimo-modelo-italiano-marca-nobili-imerium-2.jpeg"
+    ],
+    "description": "Detalhes:\nUm sofá desenvolvido para quem busca conforto, sofisticação e exclusividade.\n\nModelo Italiano\nRetrátil e reclinável\n\n \nDiferenciais:\n\nMola ensacada\nEspuma Soft D30\nEstrutura em eucalipto tratado\nCouro 100% legítimo\nPersinta italiana\nSistema retrátil e reclinável\nTotalmente personalizado, com escolha da cor do couro\n\n \nUm sofá produzido com materiais de alto padrão, pensado para proporcionar máximo conforto, durabilidade e elegância.\n&#x2728; SOFÁ NOBILI — conforto premium em cada detalhe.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Chesterfield",
+    "id": 863,
     "slug": "poltrona-chesterfield",
+    "name": "Poltrona Chesterfield",
     "min": 3400,
     "max": 4000,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-chesterfield/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/POLTRONA-CHESTERFIELD-EM-COURO-LEGITIMO-marca-nobili-imperium.jpeg"
+    ],
+    "description": "Detalhes:\nLargura: 1.20m\nPoltrona Chesterfield é o centro das atenções se estiver numa sala de estar.",
+    "inStock": true
   },
   {
-    "name": "Sofá BOX 2.20m",
+    "id": 852,
     "slug": "sofa-detalhe-costura",
+    "name": "Sofá BOX 2.20m",
     "min": 5000,
     "max": 5700,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-detalhe-costura/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-2-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-3-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-4-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-6-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-detalhe-em-costura-marca-nobili-imperium-5-scaled.jpg"
+    ],
+    "description": "SOFÁ DESTALHE COSTURA NOBILI IMPERIUM\nDetalhes\n\nCouro legitimo\nLargura 2.20m\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Sofá Ibiza tradicional",
+    "id": 831,
     "slug": "sofa-ibiza-tradicional",
+    "name": "Sofá Ibiza tradicional",
     "min": 6000,
     "max": 8400,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-ibiza-tradicional/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-1-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-2-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-3-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-4-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-5-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marca-nobili-imperium-6-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-marrom-marca-nobili-imperium-6-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-Ibiza-tradicional-couro-legitimo-Caramelo-marca-nobili-imperium-6-scaled.jpg"
+    ],
+    "description": "SOFÁ IBIZA TRADICIONAL NOBILI IMPERIUM\nOpções de tamanho\n\n2,10m\n2,40m\n2,70m\n3,00m\n\n \nDetalhes\n\nCouro legitimo\nEspuma tudo da Herval D33\nManta Premium\nFibra siliconizada\nPés em aço inoxidável\nEucalipto madeiras\nChapa naval\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Sofá Sofalini 2.20m",
+    "id": 823,
     "slug": "sofa-z",
+    "name": "Sofá Sofalini 2.20m",
     "min": 6500,
     "max": 7500,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-z/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-de-couro-legitimo-marca-nobili-imperium-2-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-de-couro-legitimo-marca-nobili-imperium-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-de-couro-legitimo-marca-nobili-imperium-3-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-de-couro-legitimo-marca-nobili-imperium-4-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-de-couro-legitimo-marca-nobili-imperium-5-scaled.jpg"
+    ],
+    "description": "SOFÁ NOBILI IMPERIUM\nDetalhes\n\nCouro legitimo\nLargura: 2.20m\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Sofá captonê",
+    "id": 804,
     "slug": "sofa-y",
+    "name": "Sofá captonê",
     "min": 6800,
     "max": 7400,
-    "category": "Sofás",
+    "category": "Sofá Living",
+    "categories": [
+      "Sofá Living"
+    ],
     "url": "https://nobiliimperium.com.br/produto/sofa-y/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-marca-nobili-imperium-1-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-marca-nobili-imperium-2-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-marca-nobili-imperium-3-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2026/10/Sofa-couro-legitimo-marca-nobili-imperium-4-scaled.jpg"
+    ],
+    "description": "SOFÁ CAPTONÊ NOBILI IMPERIUM\nDetalhes\n\nCouro legitimo\n\n7 meses garantia e cobertura &#x2705;\nFrete com seguro de carga &#x1f510;\n \nCOURO LEGÍTIMO. CONFORTO DE VERDADE.\nUm sofá que impressiona no visual e conquista no toque.\nDesign sofisticado, acabamento premium e o aconchego que sua casa merece.\n* Produzido em couro legítimo\n* Conforto incomparável\n* Elegância em cada detalhe\n* Personalização direto da fábrica\nMais do que um sofá — uma peça feita para transformar seu ambiente.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Tela",
+    "id": 554,
     "slug": "554",
+    "name": "Poltrona Tela",
     "min": 2900,
     "max": 3200,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/554/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4621-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4620-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4623-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4635-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Tela tem seu diferencial e o nome já diz tudo sobre seu design inovador.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Taco",
+    "id": 550,
     "slug": "poltrona-taco",
+    "name": "Poltrona Taco",
     "min": 2110,
     "max": 2830,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-taco/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6763-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6769-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6771-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Taco identificada pelo braço. Moderna e de tudo muito confortável. Sua estrutura é toda de metal.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Sevilha",
+    "id": 546,
     "slug": "poltrona-sevilha",
+    "name": "Poltrona Sevilha",
     "min": 3000,
     "max": 3490,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-sevilha/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4655-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4650-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Sevilha pode ser feita de duas maneiras, almofadas e couro ,ou se preferir um toque mais clássico almofadas em linho.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Sela",
+    "id": 542,
     "slug": "poltrona-sela",
+    "name": "Poltrona Sela",
     "min": 2600,
     "max": 3300,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-sela/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4712-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4714-scaled.jpg"
+    ],
+    "description": "",
+    "inStock": true
   },
   {
-    "name": "Poltrona New Chester",
+    "id": 538,
     "slug": "poltrona-new-chester",
+    "name": "Poltrona New Chester",
     "min": 4180,
     "max": 5050,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-new-chester/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B7353-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B7369-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B7371-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona New Chester é o centro das atenções se estiver numa sala de estar.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Malbec",
+    "id": 534,
     "slug": "poltrona-malbec",
+    "name": "Poltrona Malbec",
     "min": 3420,
     "max": 3960,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-malbec/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6724-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6732-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6740-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6744-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Malbec é um clássico dos clássicos, remetendo um ar mais vintage. Detalhes em tachas com cor ouro velho, pés de madeira.",
+    "inStock": true
   },
   {
-    "name": "Poltrona Luna",
+    "id": 530,
     "slug": "poltrona-luna",
+    "name": "Poltrona Luna",
     "min": 2820,
     "max": 3360,
     "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
     "url": "https://nobiliimperium.com.br/produto/poltrona-luna/",
-    "images": []
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6746-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6756-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Luna traz conforto e um toque vintage para sua sala de estar.",
+    "inStock": true
+  },
+  {
+    "id": 526,
+    "slug": "poltrona-ibiza",
+    "name": "Poltrona Ibiza",
+    "min": 2790,
+    "max": 3160,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-ibiza/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5529-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5529-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5527-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5557-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5541-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B5546-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Ibiza é o par perfeito para o Sofá Ibiza, trazendo modernidade e elegância para sua casa.",
+    "inStock": true
+  },
+  {
+    "id": 519,
+    "slug": "poltrona-grilo",
+    "name": "Poltrona Grilo",
+    "min": 3000,
+    "max": 4000,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-grilo/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6554-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6555-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6560-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Grilo base em madeira.",
+    "inStock": true
+  },
+  {
+    "id": 515,
+    "slug": "poltrona-dakota",
+    "name": "Poltrona Dakota",
+    "min": 3000,
+    "max": 3600,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-dakota/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4691-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4709-scaled.jpg"
+    ],
+    "description": "",
+    "inStock": true
+  },
+  {
+    "id": 511,
+    "slug": "poltrona-costela-puff-linho",
+    "name": "Poltrona Costela + Puff | Linho",
+    "min": 2000,
+    "max": 2000,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-costela-puff-linho/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3416-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3447-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3442-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Costela linho, com ripado de madeira e estrutura de metal . Cadeira pode ser comprada separadamente.",
+    "inStock": true
+  },
+  {
+    "id": 507,
+    "slug": "poltrona-costela-puff",
+    "name": "Poltrona Costela + Puff | Couro",
+    "min": 3300,
+    "max": 3850,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-costela-puff/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3429-2-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3621-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3622-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona costela em couro, ripado de madeira e estrutura de metal. Cadeira pode ser comprada separadamente.",
+    "inStock": true
+  },
+  {
+    "id": 503,
+    "slug": "poltrona-cigar",
+    "name": "Poltrona Cigar",
+    "min": 3070,
+    "max": 3385,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-cigar/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6586-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6648-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6656-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Cigar é linda da cabeça aos pés, com seus detalhes na costura, tachas e pés de madeira. Além de muito confortável",
+    "inStock": true
+  },
+  {
+    "id": 499,
+    "slug": "poltrona-capri",
+    "name": "Poltrona Capri",
+    "min": 1900,
+    "max": 2400,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-capri/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B9263-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B9269-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B9272-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Capri com costura em matelassê e estrutura de madeira.",
+    "inStock": true
+  },
+  {
+    "id": 495,
+    "slug": "poltrona-berger",
+    "name": "Poltrona Berger",
+    "min": 3000,
+    "max": 3500,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-berger/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B0425-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B0421-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Berger possui aplicação de tachas em seus braços e na sua lateral superior. Pés de madeira com curvas charmosas .",
+    "inStock": true
+  },
+  {
+    "id": 491,
+    "slug": "poltrona-bell",
+    "name": "Poltrona Bell",
+    "min": 3200,
+    "max": 3610,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-bell/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6675-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6676-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B6698-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Aviador delicada de cima abaixo, suas laterais são de metal, e sua costura decorativa é outro lindo detalhe.",
+    "inStock": true
+  },
+  {
+    "id": 487,
+    "slug": "poltrona-charles-eames",
+    "name": "Poltrona Charles Eames",
+    "min": 3400,
+    "max": 3800,
+    "category": "Poltronas",
+    "categories": [
+      "Poltronas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/poltrona-charles-eames/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3611-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3612-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B0257-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B0253-scaled.jpg"
+    ],
+    "description": "Detalhes:\nPoltrona Charles é um legítimo clássico, a cadeira acompanhada do Puff trazem conforto completo .",
+    "inStock": true
+  },
+  {
+    "id": 482,
+    "slug": "cadeira-londres",
+    "name": "Cadeira Londres",
+    "min": 1170,
+    "max": 1280,
+    "category": "Cadeiras",
+    "categories": [
+      "Cadeiras"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/cadeira-londres/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3654-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B3653-scaled.jpg"
+    ],
+    "description": "Detalhes:\nUm charme para sua sala de jantar, com detalhes em tachas na parte de trás. Costura",
+    "inStock": true
+  },
+  {
+    "id": 478,
+    "slug": "banco-georgia",
+    "name": "Banco Georgia",
+    "min": 1330,
+    "max": 1390,
+    "category": "Banco",
+    "categories": [
+      "Banco"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/banco-georgia/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4731-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4729-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4723-scaled.jpg"
+    ],
+    "description": "Detalhes:\nEstrutura toda em metal, estofamento de couro legítimo.",
+    "inStock": true
+  },
+  {
+    "id": 477,
+    "slug": "almofadas",
+    "name": "Almofadas",
+    "min": 90,
+    "max": 90,
+    "category": "Almofadas",
+    "categories": [
+      "Almofadas"
+    ],
+    "url": "https://nobiliimperium.com.br/produto/almofadas/",
+    "images": [
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4739-scaled.jpg",
+      "https://nobiliimperium.com.br/wp-content/uploads/2025/10/0H0B4736-scaled.jpg"
+    ],
+    "description": "Detalhes:\nProduzida em couro legítimo, com detalhes de costura. Parte detrás em linho para melhor conforto.",
+    "inStock": true
   }
 ]
